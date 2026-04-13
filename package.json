@@ -1,0 +1,40 @@
+{
+  "name": "ntrip-client",
+  "version": "0.1.0",
+  "description": "Lightweight NTRIP client for GNSS RTK correction data",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ntrip",
+    "rtcm",
+    "gnss",
+    "rtk",
+    "gps",
+    "corrections",
+    "surveying",
+    "geospatial"
+  ],
+  "author": "Christian Sidak <christian@sentineltech.eu>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Christian-Sidak/ntrip-client-ts.git"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
