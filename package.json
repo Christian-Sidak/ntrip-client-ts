@@ -1,5 +1,5 @@
 {
-  "name": "ntrip-client",
+  "name": "@christian-sidak/ntrip-client",
   "version": "0.1.0",
   "description": "Lightweight NTRIP client for GNSS RTK correction data",
   "main": "dist/index.js",
